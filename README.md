@@ -132,9 +132,6 @@ Because the page uses CDN assets, an internet connection is required for Tailwin
 
 1. Add the final official PromptEdit video links for every product proof card.
 2. Replace the audio-preview Wistia embeds with real audio assets.
-3. Publish the page on a temporary domain for the hiring submission.
-4. Record a short Loom explaining the design decisions, content tradeoffs, and where production assets would be swapped in.
-5. Test the hosted version on mobile Safari and Chrome after deployment.
 
 ## Submission Context
 
